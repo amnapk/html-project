@@ -1,0 +1,136 @@
+*{
+  font-family:"poppins",sans-serif;
+}
+
+body{
+  height: 700px; 
+  display: flex;
+  background: rgb(33, 104, 133);
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  background:url("img/Duckkk.jpeg") no-repeat;
+  background-size: cover;
+  
+  
+}
+#main{
+  display: flex;
+  height: 133.3px; 
+
+}
+.img img{
+  border: 2px solid rgb(105, 93, 116);
+  border-radius: 20px 0px 0px 20px;
+}
+
+.wrapper{
+  border: 2px solid rgb(228, 206, 206);
+  width: 420px;
+  height:400px;
+  color: rgb(25, 26, 27);
+  border-radius: 0;
+  background-color: antiquewhite;
+
+   border-radius: 0px 20px 20px 0px;
+  
+}
+
+.wrapper h1{
+  text-align: center;
+}
+
+.wrapper .inputbox{
+  height: 50px;
+  width:100%;
+  margin: 25px 0;
+  padding-left: 3px;
+ 
+
+}
+
+.inputbox input{
+  width: 395px;
+  padding: 9px;
+  border-radius: 30px;
+  outline: none;
+  border: none;
+  
+
+}
+
+.inputbox input::placeholder{
+  color: rgb(146, 125, 125);
+}
+
+.inputbox i{
+  position: relative;
+  left: 90%;
+  top: 30px;
+  color: rgb(83, 76, 76);
+
+}
+
+.wrapper .remeber{
+  display: flex;
+  justify-content: space-between;
+   padding: 10px; 
+  margin: -15px 0 15px;
+  align-items: center;
+}
+
+.remeber label input{
+  color: antiquewhite;
+  accent-color: white;
+
+}
+
+.remeber a{
+  text-decoration: none;
+  color: rgb(27, 101, 185);
+}
+
+.remeber a:hover{
+  color: rgb(141, 147, 156);
+}
+
+.wrapper .btn{
+  width: 100%;
+  height: 40px;
+  border-radius: 45px;
+}
+
+
+.wrapper .reg{
+  align-items: center;
+  margin-top: 45px;
+  padding-left: 75px;
+}
+
+.reg a{
+  
+  text-decoration: none;
+}
+
+.reg a:hover{
+  color: rgba(89, 107, 107, 0.301);
+}
+.btn{
+ padding-left: 25px;
+}
+.btn button{
+border: 1px solid black;
+margin-left: 110px;
+padding: 5px;
+border-radius: 15px;
+width: 150px;
+}
+
+
+#word{
+  color: wheat;
+  position: absolute;
+  top: 50%;
+  left: 2  7%;
+}
